@@ -21,6 +21,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0001-two-sum](https://github.com/sahayanshuman2005/LEETCODE-QUESTIONS-/tree/master/0001-two-sum) |
 | [0217-contains-duplicate](https://github.com/sahayanshuman2005/LEETCODE-QUESTIONS-/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/sahayanshuman2005/LEETCODE-QUESTIONS-/tree/master/0242-valid-anagram) |
 ## Two Pointers
 |  |
 | ------- |
@@ -38,6 +39,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0125-valid-palindrome](https://github.com/sahayanshuman2005/LEETCODE-QUESTIONS-/tree/master/0125-valid-palindrome) |
+| [0242-valid-anagram](https://github.com/sahayanshuman2005/LEETCODE-QUESTIONS-/tree/master/0242-valid-anagram) |
 | [0344-reverse-string](https://github.com/sahayanshuman2005/LEETCODE-QUESTIONS-/tree/master/0344-reverse-string) |
 ## Sorting
 |  |
@@ -45,6 +47,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0015-3sum](https://github.com/sahayanshuman2005/LEETCODE-QUESTIONS-/tree/master/0015-3sum) |
 | [0075-sort-colors](https://github.com/sahayanshuman2005/LEETCODE-QUESTIONS-/tree/master/0075-sort-colors) |
 | [0217-contains-duplicate](https://github.com/sahayanshuman2005/LEETCODE-QUESTIONS-/tree/master/0217-contains-duplicate) |
+| [0242-valid-anagram](https://github.com/sahayanshuman2005/LEETCODE-QUESTIONS-/tree/master/0242-valid-anagram) |
 | [0977-squares-of-a-sorted-array](https://github.com/sahayanshuman2005/LEETCODE-QUESTIONS-/tree/master/0977-squares-of-a-sorted-array) |
 ## Quicksort
 |  |
