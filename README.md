@@ -12,6 +12,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0075-sort-colors](https://github.com/sahayanshuman2005/LEETCODE-QUESTIONS-/tree/master/0075-sort-colors) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/sahayanshuman2005/LEETCODE-QUESTIONS-/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/sahayanshuman2005/LEETCODE-QUESTIONS-/tree/master/0209-minimum-size-subarray-sum) |
+| [0217-contains-duplicate](https://github.com/sahayanshuman2005/LEETCODE-QUESTIONS-/tree/master/0217-contains-duplicate) |
 | [0283-move-zeroes](https://github.com/sahayanshuman2005/LEETCODE-QUESTIONS-/tree/master/0283-move-zeroes) |
 | [0485-max-consecutive-ones](https://github.com/sahayanshuman2005/LEETCODE-QUESTIONS-/tree/master/0485-max-consecutive-ones) |
 | [0977-squares-of-a-sorted-array](https://github.com/sahayanshuman2005/LEETCODE-QUESTIONS-/tree/master/0977-squares-of-a-sorted-array) |
@@ -19,6 +20,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0001-two-sum](https://github.com/sahayanshuman2005/LEETCODE-QUESTIONS-/tree/master/0001-two-sum) |
+| [0217-contains-duplicate](https://github.com/sahayanshuman2005/LEETCODE-QUESTIONS-/tree/master/0217-contains-duplicate) |
 ## Two Pointers
 |  |
 | ------- |
@@ -42,6 +44,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0015-3sum](https://github.com/sahayanshuman2005/LEETCODE-QUESTIONS-/tree/master/0015-3sum) |
 | [0075-sort-colors](https://github.com/sahayanshuman2005/LEETCODE-QUESTIONS-/tree/master/0075-sort-colors) |
+| [0217-contains-duplicate](https://github.com/sahayanshuman2005/LEETCODE-QUESTIONS-/tree/master/0217-contains-duplicate) |
 | [0977-squares-of-a-sorted-array](https://github.com/sahayanshuman2005/LEETCODE-QUESTIONS-/tree/master/0977-squares-of-a-sorted-array) |
 ## Quicksort
 |  |
