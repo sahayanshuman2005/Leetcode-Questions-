@@ -11,6 +11,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0035-search-insert-position](https://github.com/sahayanshuman2005/LEETCODE-QUESTIONS-/tree/master/0035-search-insert-position) |
 | [0042-trapping-rain-water](https://github.com/sahayanshuman2005/LEETCODE-QUESTIONS-/tree/master/0042-trapping-rain-water) |
 | [0075-sort-colors](https://github.com/sahayanshuman2005/LEETCODE-QUESTIONS-/tree/master/0075-sort-colors) |
+| [0162-find-peak-element](https://github.com/sahayanshuman2005/LEETCODE-QUESTIONS-/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/sahayanshuman2005/LEETCODE-QUESTIONS-/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/sahayanshuman2005/LEETCODE-QUESTIONS-/tree/master/0209-minimum-size-subarray-sum) |
 | [0217-contains-duplicate](https://github.com/sahayanshuman2005/LEETCODE-QUESTIONS-/tree/master/0217-contains-duplicate) |
@@ -86,6 +87,7 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | ------- |
 | [0035-search-insert-position](https://github.com/sahayanshuman2005/LEETCODE-QUESTIONS-/tree/master/0035-search-insert-position) |
 | [0069-sqrtx](https://github.com/sahayanshuman2005/LEETCODE-QUESTIONS-/tree/master/0069-sqrtx) |
+| [0162-find-peak-element](https://github.com/sahayanshuman2005/LEETCODE-QUESTIONS-/tree/master/0162-find-peak-element) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/sahayanshuman2005/LEETCODE-QUESTIONS-/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/sahayanshuman2005/LEETCODE-QUESTIONS-/tree/master/0209-minimum-size-subarray-sum) |
 ## Sliding Window
