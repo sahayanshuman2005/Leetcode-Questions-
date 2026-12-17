@@ -79,9 +79,11 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 | [0007-reverse-integer](https://github.com/sahayanshuman2005/LEETCODE-QUESTIONS-/tree/master/0007-reverse-integer) |
 | [0009-palindrome-number](https://github.com/sahayanshuman2005/LEETCODE-QUESTIONS-/tree/master/0009-palindrome-number) |
 | [0050-powx-n](https://github.com/sahayanshuman2005/LEETCODE-QUESTIONS-/tree/master/0050-powx-n) |
+| [0069-sqrtx](https://github.com/sahayanshuman2005/LEETCODE-QUESTIONS-/tree/master/0069-sqrtx) |
 ## Binary Search
 |  |
 | ------- |
+| [0069-sqrtx](https://github.com/sahayanshuman2005/LEETCODE-QUESTIONS-/tree/master/0069-sqrtx) |
 | [0167-two-sum-ii-input-array-is-sorted](https://github.com/sahayanshuman2005/LEETCODE-QUESTIONS-/tree/master/0167-two-sum-ii-input-array-is-sorted) |
 | [0209-minimum-size-subarray-sum](https://github.com/sahayanshuman2005/LEETCODE-QUESTIONS-/tree/master/0209-minimum-size-subarray-sum) |
 ## Sliding Window
@@ -96,4 +98,8 @@ A collection of LeetCode questions to ace the coding interview! - Created using 
 |  |
 | ------- |
 | [0050-powx-n](https://github.com/sahayanshuman2005/LEETCODE-QUESTIONS-/tree/master/0050-powx-n) |
+## Newton's Method
+|  |
+| ------- |
+| [0069-sqrtx](https://github.com/sahayanshuman2005/LEETCODE-QUESTIONS-/tree/master/0069-sqrtx) |
 <!---LeetCode Topics End-->
