@@ -20,7 +20,6 @@ public:
                 } else {
                     water += rightMax - height[right];
                 }
-
                 right--;
             }
         }
